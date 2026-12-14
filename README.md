@@ -1,14 +1,17 @@
 <div align="center">
 
-# 👋 Hi, I'm Akash Garg
+# Hi, I'm Akash Garg
 
-**Full-Stack Web Developer & AI / MCP Systems Builder**
+**Senior Java Backend & Integration Engineer | AI / MCP Systems Builder**
 
-*Building interactive Next.js applications, Model Context Protocol (MCP) developer tooling, and automated cloud workflows.*
+*7+ years building Spring Boot microservices & Apache Camel integrations @ TCS, alongside Next.js apps and Model Context Protocol (MCP) tooling.*
 
 <p>
   <a href="https://akashgargdev.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-akashgargdev.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio Website" />
+  </a>
+  <a href="https://www.linkedin.com/in/akash-garg-dev/">
+    <img src="https://img.shields.io/badge/LinkedIn-akash--garg--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/akashgargsdps?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
@@ -22,41 +25,45 @@
 
 ---
 
-## 🚀 Featured Projects
+## Enterprise & AI Focus
 
-| Project | What It Does | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🌐 [Akash Garg Portfolio & CMS](https://github.com/akashgargsdps/akash-garg)** | Interactive developer portfolio with motion choreography and a custom `/admin` CMS powered by Netlify Blobs. | Next.js 16, React 19, TypeScript, Tailwind CSS v4, GSAP, Framer Motion, Lenis, Netlify Blobs | [**Live Site**](https://akashgargdev.netlify.app/) • [**Repo**](https://github.com/akashgargsdps/akash-garg) |
-| **🎨 [Project Showcase MCP](https://github.com/akashgargsdps/project-showcase-mcp)** | TypeScript MCP server that indexes GitHub repos, detects stacks, captures Playwright desktop/mobile screenshots, and exports verified portfolio JSON. | TypeScript, MCP SDK, Octokit, Playwright, Express, Vitest, Zod | [**Repo**](https://github.com/akashgargsdps/project-showcase-mcp) |
-| **⚡ meta-mcp-optimizer** | MCP Context Firewall & multiplexing gateway (STDIO/HTTP/SSE) with BM25 routing, compression, head+tail spill buffering, and per-tool circuit breaking. | Python, FastMCP, Pydantic, tiktoken, SQLite, pytest | *Private repo* |
-| **🎓 [Anika Academy](https://github.com/akashgargsdps/AnikaAcademy)** | Full-stack educational & coaching institute web app with animated course showcases and an Express + Nodemailer inquiry API. | React 19, Framer Motion, React Router, Express, Nodemailer | [**Live Site**](https://anikaacademy.netlify.app/) • [**Repo**](https://github.com/akashgargsdps/AnikaAcademy) |
+- **Backend & Integration:** 25+ Spring Boot microservices built inside a 287+ microservice middleware platform (logistics, connected-car, healthcare), parallel Apache Camel routing/transformation, ActiveMQ & WebSphere MQ, PostgreSQL, AWS, and Azure DevOps.
+- **Agentic AI & MCP:** **Claude Certified Developer - Foundations** (Anthropic, Nov 2026) & **Claude Certified Associate - Foundations** (Anthropic, Oct 2026) — building Claude Code workflows and MCP servers.
 
 ---
 
-## 🔄 How My Portfolio & MCP Projects Connect
+## Featured Public Projects
+
+| Project | What It Does | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[Akash Garg Portfolio & CMS](https://github.com/akashgargsdps/akash-garg)** | Interactive developer portfolio with motion choreography and a custom `/admin` CMS powered by Netlify Blobs. | Next.js 16, React 19, TypeScript, Tailwind CSS v4, GSAP, Framer Motion, Lenis, Netlify Blobs | [**Live Site**](https://akashgargdev.netlify.app/) • [**Repo**](https://github.com/akashgargsdps/akash-garg) |
+| **[Project Showcase MCP](https://github.com/akashgargsdps/project-showcase-mcp)** | TypeScript MCP server that indexes GitHub repos, detects stacks, captures Playwright desktop/mobile screenshots, and exports verified portfolio JSON. | TypeScript, MCP SDK, Octokit, Playwright, Express, Vitest, Zod | [**Repo**](https://github.com/akashgargsdps/project-showcase-mcp) |
+| **[Anika Academy](https://github.com/akashgargsdps/AnikaAcademy)** | Full-stack educational & coaching institute web app with animated course showcases and an Express + Nodemailer inquiry API. | React 19, Framer Motion, React Router, Express, Nodemailer | [**Live Site**](https://anikaacademy.netlify.app/) • [**Repo**](https://github.com/akashgargsdps/AnikaAcademy) |
+
+---
+
+## How My Portfolio & MCP Pipeline Connect
 
 ```mermaid
 flowchart LR
     Repos["GitHub Repositories"] -->|Octokit + Playwright| Showcase["project-showcase-mcp"]
     Showcase -->|Structured JSON + Release Assets| Portfolio["akashgargdev.netlify.app"]
-    Agents["AI Coding Agents"] -->|STDIO / HTTP / SSE| Gateway["meta-mcp-optimizer (Context Firewall)"]
-    Gateway --> Showcase
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,nextjs,react,tailwind,nodejs,express,playwright,netlify,git,github" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,aws,azure,docker,jenkins,ts,py,nextjs,react,tailwind,nodejs,playwright,netlify,git,github" alt="Tech Stack Icons" />
 </div>
 
-- **Frontend & Motion:** Next.js, React, TypeScript, Tailwind CSS, Framer Motion, GSAP, Lenis
-- **Backend & Automation:** Node.js, Express, Python, FastMCP, SQLite, Zod, Playwright
-- **AI / Tooling & Cloud:** Model Context Protocol (MCP), Anthropic SDK, GitHub Actions, Netlify & Netlify Blobs
+- **Backend, Integration & Cloud:** Java, Spring Boot, Apache Camel, Microservices, PostgreSQL, ActiveMQ, WebSphere MQ, AWS (S3, Glue, CloudWatch), Azure DevOps, Docker, Jenkins
+- **Frontend & Automation:** TypeScript, Next.js, React, Node.js, Express, Tailwind CSS, Playwright
+- **AI & Tooling:** Model Context Protocol (MCP), Claude Code, Anthropic SDK, Python, FastMCP, GitHub Actions, Netlify
 
 ---
 
 <div align="center">
-<sub>⭐ Check out my live work at <a href="https://akashgargdev.netlify.app/">akashgargdev.netlify.app</a></sub>
+<sub>Connect on <a href="https://www.linkedin.com/in/akash-garg-dev/">LinkedIn</a> or explore my portfolio at <a href="https://akashgargdev.netlify.app/">akashgargdev.netlify.app</a></sub>
 </div>
